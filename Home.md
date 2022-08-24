@@ -1,1 +1,2 @@
-Welcome to the team-repo-2 wiki!
+- 회의록
+  - [회의록 (2022. 08. 07.) 프로젝트 방향](https://github.com/zb-dss-3rd/team-repo-2/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-(2022.-08.-07.)---%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%A9%ED%96%A5)
