@@ -1,2 +1,8 @@
-- 회의록
-  - [회의록 (2022. 08. 07.) 프로젝트 방향](https://github.com/zb-dss-3rd/team-repo-2/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-(2022.-08.-07.)---%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%A9%ED%96%A5)
+# 회의록
+- [[2022. 08. 26.] 회의록](https://github.com/zb-dss-3rd/team-repo-2/wiki/%5B2022.-08.-26.%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+---
+
+# Study Log
+  - [[배경 지식 스터디] 3D Object Detection 관련 기술, PointNet, PointNet , LaserNet, PointPillars](https://github.com/zb-dss-3rd/team-repo-2/wiki/%5B%EB%B0%B0%EA%B2%BD-%EC%A7%80%EC%8B%9D-%EC%8A%A4%ED%84%B0%EB%94%94%5D-3D-Object-Detection-%EA%B4%80%EB%A0%A8-%EA%B8%B0%EC%88%A0,-PointNet,-PointNet--,-LaserNet,-PointPillars)
+
