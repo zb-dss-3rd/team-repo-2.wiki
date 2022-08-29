@@ -1,3 +1,12 @@
+# 목차
+1. Methods of 3D Objext Detection
+2. Point Net
+3. Point Net ++
+4. Laser Net
+5. PointPillars
+6. Epilogue
+
+
 # 1. Methods of 3D Objext Detection
 
 - Region Proposal based methods
@@ -98,3 +107,15 @@
 참고 논문: [PointPillars: Fast Encoders for Object Detection from Point Clouds](https://arxiv.org/pdf/1812.05784.pdf)
 
 참고 기사: [PointPillars — 3D Point Clouds Bounding Box Detection and Tracking (PointNet, PointNet++, LaserNet, Point Pillars and Complex Yolo) — Series 5 (Part 5)](https://becominghuman.ai/pointpillars-3d-point-clouds-bounding-box-detection-and-tracking-pointnet-pointnet-lasernet-67e26116de5a)
+
+---
+# 6. Epilogue
+
+> 기존의 방식들을 활용하여 보다 나은 기술이 생겨난다.
+
+이번 스터디를 통해 기존의 기술을 활용하고, 또 그렇게 생겨난 기술을 활용하여 단점을 보완한 보다 나은 기술이 만들어지는 등 과정을 보게 된 것 같다.
+
+프로젝트 시작에 앞서 기초적인 배경지식을 쌓을 수 있어서 좋은 시간이었다.
+
+프로젝트를 잘 완성하도록 기존 기술에서 우리가 필요한 기술들을 잘 찾아 융합하도록 이제는 하나씩 직접 구현해보기 시작해야겠다.
+
