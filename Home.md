@@ -1,5 +1,6 @@
 # 회의록
 - [[2022. 08. 26.] 회의록](https://github.com/zb-dss-3rd/team-repo-2/wiki/%5B2022.-08.-26.%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [[2022. 09. 01.] 회의록](https://github.com/zb-dss-3rd/team-repo-2/wiki/%5B2022.-09.-01.%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ---
 
